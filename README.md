@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3903-smallest-stable-index-i) |
+| [4007-widest-possible-fence](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4007-widest-possible-fence) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [4007-widest-possible-fence](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4007-widest-possible-fence) |
 ## Matrix
 |  |
 | ------- |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3499-maximize-active-section-with-trade-i) |
+| [4007-widest-possible-fence](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4007-widest-possible-fence) |
 ## Number Theory
 |  |
 | ------- |
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/0347-top-k-frequent-elements) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [4007-widest-possible-fence](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4007-widest-possible-fence) |
 ## Divide and Conquer
 |  |
 | ------- |
