@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3903-smallest-stable-index-i) |
 | [4007-widest-possible-fence](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4007-widest-possible-fence) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3620-network-recovery-pathways](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3620-network-recovery-pathways) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3333-find-the-original-typed-string-ii](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3333-find-the-original-typed-string-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3903-smallest-stable-index-i) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Math
 |  |
 | ------- |
@@ -476,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ganeshkarthik016/leetcode-questions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## String Matching
 |  |
 | ------- |
